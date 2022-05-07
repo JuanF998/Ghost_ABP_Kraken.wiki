@@ -1,1 +1,1 @@
-Welcome to the Ghost_ABP_Kraken wiki!
+[Pros y contras de Kraken](Pros-y-contras-de-Cypress)
