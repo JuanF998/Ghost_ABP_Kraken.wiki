@@ -1,1 +1,1 @@
-[Pros y contras de Kraken](Pros-y-contras-de-Kraken)
+[Pros y Contras de Kraken](Pros-y-contras-de-Kraken)
