@@ -1,6 +1,4 @@
 ## Proyecto Ghost_ABP_Kraken
-
-## Proyecto E-Porra
 ### Integrantes
 
 | Nombre                    | Correo                    |
