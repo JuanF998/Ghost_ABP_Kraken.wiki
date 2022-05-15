@@ -1,3 +1,5 @@
+##Resamble.js
+
 | **Pros**                                                                                                                                                                     | **Contras**                                                                                                                              |
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------|
 | Facilidad para ver diferencias entre varias imágenes al realizar una comparación de todos los píxeles de cada una. |  Requiere que algunas etapas intervención de un humano para definir si los hallazgos corresponden a problemas de interfaz. |
@@ -6,3 +8,5 @@
 |                                                                                 |       |
 | |  |
 | | 
+
+##Backstop.js
